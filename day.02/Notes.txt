@@ -1,0 +1,17 @@
+<!DOCTYPE html> helps us to identify the version of the html (HTML5)
+type of document is html
+document : html file 
+
+meta means information about information.(extra)
+
+
+----------------------------------------------------------------------------------------------------------------------------------------
+type of tags:
+1. opening tag
+2.closing tag
+3.self closing tag: img,hr,br
+4.block:block white space: p,pre
+5.inline:do not block white space
+----------------------------------------------------------------------------------------------------------------------------------------
+Use imgbb.com (for shorting the address the images)
+if you want to get the same content use </pre
