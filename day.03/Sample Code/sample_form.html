@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sample Form Code</title>
+</head>
+<body>
+    <h2><i><u>Student Admission form</u></i></h2>
+
+    <form>
+        <fieldset>
+            <legend>Personal Information</legend>
+
+            <label for="fullname">Your Full Name:</label>
+            <input type="text" name="fullname" id="fullname" value="" placeholder="enter here...">
+
+            <br>
+            <label for="age">Your Current Age:</label>
+            <input type="number" name="age" id="age" value="" placeholder="enter here...">
+
+            <br>
+            <label for="email">Your Email Address:</label>
+            <input type="email" name="email" id="email" value="" placeholder="enter here...">
+
+            <br>
+            <label for="dob">Date of Birth:</label>
+            <input type="date" name="dob" id="dob" value="">
+            <br>
+
+            <label for="desc">Describe Yourself in 100 words</label>
+            <br>
+            <textarea name="desc" id="desc" cols="60" rows="5"></textarea>
+        </fieldset>
+
+        <fieldset>
+            <legend>Education Information</legend>
+
+            <label for="course">Choose Your Course:</label>
+            <div id="course">
+                <input type="radio" name="course" value="btech"> <span>B.Tech</span>
+                <input type="radio" name="course" value="mtech"> <span>M.Tech</span>
+                <input type="radio" name="course" value="bca"> <span>BCA</span>
+                <input type="radio" name="course" value="mca"> <span>MCA</span>
+            </div>
+
+            <br>
+            <label for="societies">University Technical Societies Joined by You?</label>
+            <div id="societies">
+                <input type="checkbox" name="societies" value="csi"> <span>CSI</span>
+                <input type="checkbox" name="societies" value="ieee"> <span>IEEE</span>
+                <input type="checkbox" name="societies" value="sih"> <span>SIH</span>
+                <input type="checkbox" name="societies" value="none"> <span>None</span>
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <legend>Food Preference</legend>
+
+            <label for="dish">Choose Your Favourite Food Type</label>
+            <select name="dish" id="dish">
+                <option value="1">North Indian</option>
+                <option value="2">South Indian</option>
+                <option value="3">Western Indian</option>
+                <option value="4">Eastern Indian</option>
+                <option value="5">Middle Indian</option>
+            </select>
+
+            <br>
+            <label for="fruits">Choose Your Favourite Fruit</label>
+            <select name="fruits" id="fruits">
+                <optgroup label="Seasonal">
+                    <option value="mango">Mango</option>
+                    <option value="watermelon">Water melon</option>
+                    <option value="muskmelon">Musk melon</option>
+                </optgroup>
+
+                <optgroup label="Berries">
+                    <option value="crane">Crane berries</option>
+                    <option value="blue">Blue Berries</option>
+                    <option value="cherry">Red Cherries</option>
+                    <option value="wild">Wild Berries</option>
+                </optgroup>
+
+                <optgroup label="Exotic">
+                    <option value="kiwi">Kiwi</option>
+                    <option value="dragon">Dragon Fruit</option>
+                    <option value="avocado">Avocado</option>
+                </optgroup>
+            </select>
+        </fieldset>
+
+        <input type="submit" value="Submit Form">
+        <input type="reset" value="Reset Form">
+    </form>
+</body>
+</html>

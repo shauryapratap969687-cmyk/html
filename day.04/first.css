@@ -1,0 +1,35 @@
+* {
+    word-spacing: 20px;
+    text-align: center;
+    background-color: black;
+
+}
+
+
+h1{
+
+    color:coral;
+    background-color: aliceblue;
+    outline-color: black;
+    
+}
+
+h2{
+    color: crimson;
+    background-color: antiquewhite;
+
+}
+#btn {
+    background-color: blue;
+}
+
+.aiml {
+    font-size: 50px;
+    background-color: darkcyan ;
+}
+
+button.class{
+    color: black;
+    font-weight: bold;
+    background-color: brown;
+}
